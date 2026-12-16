@@ -8,16 +8,20 @@ redirect_from:
 ---
 
 
-I’m a PhD student in the Paul G. Allen School of Computer Science & Engineering at the University of Washington, where I am fortunate to be advised by [Kevin Jamieson](https://homes.cs.washington.edu/~jamieson). I work broadly on the theory of machine learning and algorithms for decision-making under uncertainty. reviously, I completed my undergraduate degree in Computer Science with a minor in Mathematics from Sharif University of Technology, where my thesis was supervised by [Salman Beigi](https://salmanbeigi.github.io/).
+I am a PhD candidate in the Paul G. Allen School of Computer Science & Engineering at the University of Washington, where I am fortunate to be advised by [Kevin Jamieson](https://homes.cs.washington.edu/~jamieson). I work on robustness in reinforcement learning and sequential decision-making, and more recently in LLM post-training. I also interned at Uniphore, where I was mentored by [Peng Qi](https://qipeng.me). Previously, I completed my undergraduate degree in Computer Science with a minor in Mathematics at Sharif University of Technology.
 
-## Preprints
+## Selected Papers
 
-*Optimal Pricing for Bundles: Using Submodularity in Offline and Online Settings* — **Online Learning and Economics Workshop at EC 2025**, 2025.
-  Authors: *Artin Tajdini*, Lalit Jain, Kevin Jamieson.
+* *Optimal Linear Regression Without a Variance* — **NeurIPS 2026**, 2026.
+  Authors: *Artin Tajdini*, Jasper C.H. Lee, Jonathan Scarlett, Kevin Jamieson. [arXiv](https://arxiv.org/abs/2611.27983)
 
-## Publications
+* *One Task, Many Interfaces: Simple Cross-Interface Consistency Training Improves LLM Agent Robustness* — **Preprint**, 2026.
+  Authors: *Artin Tajdini*, Manpreet Kaur, Peng Qi. [arXiv](https://arxiv.org/abs/2610.20576)
 
-* *Improved Regret Bounds for Linear Bandits with Heavy-Tailed Rewards* — **To appear at NeurIPS 2025**, 2025.
+* *Defense via Consensus: Mitigating Subliminal Learning through Multi-Teacher Distillation* — **Preprint**, 2026.
+  Authors: Adhyyan Narang, *Artin Tajdini*, Claire Zhang, Jamie Morgenstern. [arXiv](https://arxiv.org/abs/2607.23394)
+
+* *Improved Regret Bounds for Linear Bandits with Heavy-Tailed Rewards* — **ARLET Workshop at NeurIPS 2025 (Oral)**, 2025.
   Authors: *Artin Tajdini*, Jonathan Scarlett, Kevin Jamieson. [arXiv](https://arxiv.org/abs/2506.04775) | [short talk](https://www.youtube.com/watch?v=iNzeDYkbiF4)
 
 * *Learning to Incentivize in Repeated Principal-Agent Problems with Adversarial Agent Arrivals* — **ICML 2025**, 2025. 
@@ -29,8 +33,5 @@ I’m a PhD student in the Paul G. Allen School of Computer Science & Engineerin
 * *Nearly Minimax Optimal Submodular Maximization with Bandit Feedback* — **NeurIPS 2024**, 2024. 
   Authors: *Artin Tajdini*, Lalit Jain, Kevin Jamieson. [arXiv](https://arxiv.org/abs/2310.18465)
 
-* *Time and Query-Optimal Quantum Algorithms Based on Decision Trees* — **ACM Transactions on Quantum Computing (TQC)**, 2022.
+* *Time- and Query-Optimal Quantum Algorithms Based on Decision Trees* — **ACM Transactions on Quantum Computing (TQC)**, 2022.
   Authors: Salman Beigi, Leila Taghavi, *Artin Tajdini*. [arXiv](https://arxiv.org/abs/2105.08309)
-
-* *On a question of Haemers regarding vectors in the nullspace of Seidel matrices* — **Linear Algebra and its Applications (LAA)**, 2021.
-  Authors: Saieed Akbari, Sebastian M. Cioabă, Samira Goudarzi, Aidin Niaparast, *Artin Tajdini*.  [arXiv](https://arxiv.org/abs/2011.06435)
